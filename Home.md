@@ -1,5 +1,5 @@
 
-[linux config]
+[linux config](linux-config)
 
 [vim常用命令]
 
