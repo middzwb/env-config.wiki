@@ -1,6 +1,6 @@
-# linux
-
 ## config 
+
+----- 
 
 ### zsh
 
@@ -8,26 +8,24 @@
 
 #### ohmyzsh主题
 
-Powerlevel10k
+[Powerlevel10k](https://github.com/romkatv/powerlevel10k)
+
+自定义提示符颜色等可在~/.p10k.zsh中修改
 
 windows所需字体： git clone https://github.com/powerline/fonts.git --depth=1
 
-### 插件
+#### 插件
 
-* zsh-syntax-highlighting
+* [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md)
 * autojump
 
 -----
 
-### vscode打开终端字体乱码
-
-设置 terminal font： DejaVu Sans Mono for Powerline
-
 ### tmux
 
-### 插件
+#### 插件
 
-* tmux-resurrect
+[tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect)
 
 -----
 
