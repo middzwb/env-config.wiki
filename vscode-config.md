@@ -27,19 +27,21 @@ keybindings.json中配置
 ]
 ```
 
+-----
+
 ### 关闭预览模式
 
 预览模式即打开新的文件会覆盖当前文件，不会另开新页面。
 
 enablePreivew:false
 
-### cursor blinking
+### 关闭光标闪烁
 
-关闭光标闪烁
+cursor blinking
+
+-----
 
 ## 快捷键
-
-shift + f12 查看调用该函数的引用
 
 在vim插件中自定义快捷键(vscode自定义快捷键的when实在是找不到哪个是非编辑模式)
 
@@ -51,6 +53,12 @@ shift + f12 查看调用该函数的引用
             "before": ["<leader>","m"],
             "commands": [
                 "highlightwords.addHighlight"   // 一个类似于mark.vim的单词高亮插件
+            ]
+        },
+        {
+            "before": ["<leader>","]"],
+            "commands": [
+                "editor.action.peekDefinition"
             ]
         }
     ],
