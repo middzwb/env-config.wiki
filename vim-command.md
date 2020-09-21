@@ -1,24 +1,8 @@
 
-w 移动到下一个单词的开始
+w b ge gd # * ce de ~
 
-e 移动到下一个单词的结尾
+## 自动补全的颜色设置
 
-b 移动到上一个单词的开始
-
-ge 移动到上一个单词的结尾
-
-gd go to define。可作为快速选择
-
-\# 倒序选择搜索光标所在单词
-
-\* 正序搜索光标所在单词
-
-ce 删除当前单词并进入insert模式
-
-de 删除当前单词
-
-~ 当前光标的字母大小写转换
-
-### vim-go
-
-* shift+k == :GoDoc 显示函数原型
+highlight Pmenu ctermbg=darkgrey ctermfg=black
+highlight PmenuSel ctermbg=lightgrey ctermfg=black
+gui的话把ctermbg改为guibg（没测过）
