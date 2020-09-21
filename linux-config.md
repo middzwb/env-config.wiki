@@ -36,3 +36,20 @@ windows所需字体： git clone https://github.com/powerline/fonts.git --depth=
 * 抓http包 tcpdump -i any -s 0 'tcp port http' -w /tmp/http.cap
 
 `-i`指定网卡
+
+-----
+
+修改bash的提示符
+
+```bash
+export PS1='[\e[1;4;34;40m][\w \t]$[\e[0m]' // modify shell status
+```
+
+颜色设置
+
+```bash
+echo $TERM
+xterm-256color
+
+for i in {0..255}; do print -Pn "%K{$i}  %k%F{$i}${(l:3::0:)i}%f " ${${(M)$((i%6)):#3}:+$'\n'}; done
+```
