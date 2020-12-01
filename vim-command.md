@@ -1,5 +1,5 @@
 
-w b ge gd # * ce de ~
+w b ge gd # * ce de ~  ctrl-a  ctrl-x
 
 ## 自动补全的颜色设置
 
