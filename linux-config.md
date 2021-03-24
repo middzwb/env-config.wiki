@@ -6,10 +6,6 @@
 
 ### ohmyzsh
 
-#### ohmyzsh主题
-
-[Powerlevel10k](https://github.com/romkatv/powerlevel10k)
-
 自定义提示符颜色等可在~/.p10k.zsh中修改
 
 windows所需字体： git clone https://github.com/powerline/fonts.git --depth=1
